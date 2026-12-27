@@ -230,7 +230,7 @@ function Storefront() {
                 <p className="text-sm text-deep-rose">Made by hand</p>
                 <h2 className="mt-2 font-display text-5xl text-berry">Handmade gifts with a maker&apos;s hand</h2>
                 <p className="mt-3 max-w-2xl text-sm leading-6">
-                  Crochet flowers, mini dolls, scarves, and spa boxes from Ethiopian makers. Start with a handmade package, or tuck a single piece into a custom box.
+                  Crochet flowers, mini dolls, scarves, handmade earrings, and spa boxes from Ethiopian makers. Start with a handmade package, or tuck a single piece into a custom box.
                 </p>
               </div>
               <button
@@ -298,7 +298,7 @@ function Storefront() {
           <div className="mx-auto max-w-6xl">
             <h2 className="font-display text-5xl text-berry">Build your own package</h2>
             <p className="mt-3 max-w-2xl text-sm leading-6">
-              Metref Shamas candles, Sudoku, the coloring book and 24 color pencils, all eleven artisan pieces, plus lip gloss, journals, tumblers, perfume, and chocolate. Everything you tap goes into the active recipient box.
+              Metref Shamas candles, Sudoku, the coloring book and 24 color pencils, handmade earrings and artisan pieces, plus lip gloss, journals, tumblers, perfume, and chocolate. Everything you tap goes into the active recipient box.
             </p>
             <div className="mt-8 flex flex-wrap gap-2">
               {ITEM_FILTERS.map((filter) => {
@@ -403,10 +403,17 @@ function Storefront() {
               </button>
             </div>
             <div className="bg-white p-4 text-ink">
-              <img src="/images/vendor/metref-collection-flatlay.jpg" alt="Metref Shamas candle collection" className="h-64 w-full object-cover" />
-              <h3 className="mt-4 font-display text-3xl text-berry">Metref Shamas</h3>
+              <img
+                src="/images/ready-made/post-24-christmas-gift-box.jpg"
+                alt="Enku Gifts wrapped Christmas gift box with a red ribbon"
+                className="h-64 w-full object-cover"
+              />
+              <h3 className="mt-4 font-display text-3xl text-berry">Wrapped and ready to give</h3>
               <p className="mt-2 text-sm leading-6">
-                Empowered candles by women. Deep red and emerald bowl candles, ribbon jars, votives, and festive cones sit beside our handmade shelf.
+                Every Enku box is packed by hand, wrapped, and finished with a ribbon so it arrives ready to give.
+              </p>
+              <p className="mt-3 text-sm leading-6">
+                Partner brand: Metref Shamas. Enku Gifts curates their candles inside our packages.
               </p>
             </div>
           </div>
