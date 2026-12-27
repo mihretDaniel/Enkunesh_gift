@@ -94,15 +94,13 @@ function Storefront() {
                 </a>
               </div>
             </div>
-            <div className="hero-showcase relative">
-              <div className="bg-pink p-6 sm:p-8">
-                <img
-                  src="/images/hero-wrapped-boxes.png"
-                  alt="Three kraft gift boxes wrapped with red ribbons"
-                  className="mx-auto h-[420px] w-full object-contain"
-                />
-              </div>
-              <div className="float-badge absolute -left-3 top-8 bg-white px-4 py-3 shadow-[0_12px_30px_rgba(90,24,50,0.12)]">
+            <div className="hero-showcase bg-transparent">
+              <img
+                src="/images/hero-wrapped-boxes.png"
+                alt="Three kraft gift boxes wrapped with pink satin and glitter ribbons"
+                className="mx-auto h-[420px] w-full bg-transparent object-contain"
+              />
+              <div className="float-badge mx-auto mt-3 w-fit bg-white px-4 py-3 shadow-[0_12px_30px_rgba(90,24,50,0.12)]">
                 <p className="text-xs text-deep-rose">Signature wrapping</p>
                 <p className="font-display text-xl text-berry">Hand-Wrapped, Ready to Delight</p>
               </div>
