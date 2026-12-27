@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local design-skill cache, not part of the storefront
+.agents/
+skills-lock.json
