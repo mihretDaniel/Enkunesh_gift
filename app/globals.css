@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+:root {
+  --white: #ffffff;
+  --blush: #fff7fa;
+  --pink: #f4b8ca;
+  --rose: #e589a8;
+  --deep-rose: #d96b90;
+  --berry: #5a1832;
+  --ink: #1f171a;
+  --line: #f0d5de;
+  --shadow: 0 18px 40px rgba(90, 24, 50, 0.12);
+}
+
+@theme inline {
+  --color-white: var(--white);
+  --color-blush: var(--blush);
+  --color-pink: var(--pink);
+  --color-rose: var(--rose);
+  --color-deep-rose: var(--deep-rose);
+  --color-berry: var(--berry);
+  --color-ink: var(--ink);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--font-sans), "Plus Jakarta Sans", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--berry);
+  outline-offset: 3px;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-script {
+  font-family: var(--font-script), cursive;
+}
+
+.font-playful {
+  font-family: var(--font-playful), cursive;
+}
+
+.font-editorial {
+  font-family: var(--font-editorial), Georgia, serif;
+}
+
+.font-retro {
+  font-family: var(--font-retro), sans-serif;
+}
+
+.hairline {
+  border: 1px solid var(--line);
+}
+
+.lift {
+  transition: transform 280ms ease, box-shadow 280ms ease;
+}
+
+.lift:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow);
+}
+
+.hero-word {
+  animation: rise-in 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.hero-word:nth-child(2) {
+  animation-delay: 120ms;
+}
+
+.hero-word:nth-child(3) {
+  animation-delay: 220ms;
+}
+
+.hero-copy {
+  animation: rise-in 900ms cubic-bezier(0.2, 0.8, 0.2, 1) 280ms both;
+}
+
+.hero-showcase {
+  animation: showcase-in 1100ms cubic-bezier(0.2, 0.8, 0.2, 1) 180ms both;
+}
+
+.float-badge {
+  animation: float-badge 3.4s ease-in-out infinite;
+}
+
+.filter-count {
+  display: inline-block;
+  transition: transform 220ms ease, color 220ms ease;
+}
+
+.filter-tab[aria-pressed="true"] .filter-count,
+.filter-tab:hover .filter-count {
+  transform: translateY(-3px);
+}
+
+.card-enter {
+  animation: rise-in 620ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.seal-stage {
+  animation: seal-pop 700ms cubic-bezier(0.2, 0.9, 0.2, 1) both;
+}
+
+.seal-ribbon {
+  animation: ribbon-draw 900ms ease both;
+}
+
+.postcard-flip {
+  transform-style: preserve-3d;
+  transition: transform 700ms ease;
+}
+
+.postcard-flip.is-back {
+  transform: rotateY(180deg);
+}
+
+.postcard-face {
+  backface-visibility: hidden;
+}
+
+.postcard-back {
+  transform: rotateY(180deg);
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes showcase-in {
+  from {
+    opacity: 0;
+    transform: translateY(36px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes float-badge {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes seal-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes ribbon-draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-word,
+  .hero-copy,
+  .hero-showcase,
+  .float-badge,
+  .card-enter,
+  .seal-stage,
+  .seal-ribbon,
+  .lift,
+  .filter-count,
+  .postcard-flip {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
