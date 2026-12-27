@@ -47,7 +47,6 @@ function Storefront() {
     [itemFilter],
   );
 
-  const featured = packages.find((entry) => entry.justLanded) ?? packages[3];
 
   return (
     <div className="bg-white pb-28 text-ink">
@@ -96,16 +95,16 @@ function Storefront() {
               </div>
             </div>
             <div className="hero-showcase relative">
-              <div className="overflow-hidden bg-pink p-4">
+              <div className="bg-pink p-6 sm:p-8">
                 <img
-                  src={featured.image}
-                  alt={featured.title}
-                  className="h-[420px] w-full object-cover"
+                  src="/images/hero-wrapped-boxes.png"
+                  alt="Three kraft gift boxes wrapped with red ribbons"
+                  className="mx-auto h-[420px] w-full object-contain"
                 />
               </div>
               <div className="float-badge absolute -left-3 top-8 bg-white px-4 py-3 shadow-[0_12px_30px_rgba(90,24,50,0.12)]">
-                <p className="text-xs text-deep-rose">Just landed</p>
-                <p className="font-display text-xl text-berry">{featured.title}</p>
+                <p className="text-xs text-deep-rose">Signature wrapping</p>
+                <p className="font-display text-xl text-berry">Hand-Wrapped, Ready to Delight</p>
               </div>
             </div>
           </div>
